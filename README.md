@@ -1,5 +1,5 @@
 # Muhammad Mustafa Baig — Portfolio
-**Live site: https://muhammadb786.github.io/portfolio/**
+**Live site: https://muhammadb786.github.io/Portfolio-Website/**
 
 A one-page personal portfolio website: who I am, what I've built, and how to reach me — scannable in under 30 seconds.
 
